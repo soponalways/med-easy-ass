@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import React from 'react';
 import { Patient } from './PatientTable';
 type Props = {
@@ -9,7 +8,7 @@ const PatientRow = ({ p }: Props) => {
     return (
         <tr
             key={p.patient_id}
-            className="border-b hover:bg-gray-50 transition"
+            className="border-b border-b-blue-500 hover:bg-gray-50 transition"
         >
             {/* ID */}
             <td className="py-4 px-2 text-gray-600">
@@ -19,13 +18,9 @@ const PatientRow = ({ p }: Props) => {
             {/* Name + Avatar */}
             <td className="py-4 px-2">
                 <div className="flex items-center gap-3">
-                    <Image
-                        src={p.photo_url || "https://gov.uk/lorem/quisque/ut/erat/curabitur/gravida.xml?iaculis=accumsan&congue=tortor&vivamus=quis&metus=turpis&arcu=sed&adipiscing=ante&molestie=vivamus&hendrerit=tortor&at=duis&vulputate=mattis&vitae=egestas&nisl=metus&aenean=aenean&lectus=fermentum&pellentesque=donec&eget=ut&nunc=mauris&donec=eget&quis=massa&orci=tempor&eget=convallis&orci=nulla&vehicula=neque&condimentum=libero&curabitur=convallis&in=eget&libero=eleifend&ut=luctus&massa=ultricies&volutpat=eu"}
-                        alt={p.patient_name}
-                        width={32}
-                        height={32}
-                        className="w-8 h-8 rounded-full object-cover"
-                    />
+                    <div className="w-12 bg-gray-400 h-12 rounded-full flex text-center items-center">
+                        <p className="text-2xl text-center mx-auto">{p.patient_name[0]}</p>
+                    </div>
                     <span className="font-medium text-gray-800">
                         {p.patient_name}
                     </span>
@@ -59,11 +54,6 @@ const PatientRow = ({ p }: Props) => {
                     }`}
             >
                 {contact.email || "N/A"}
-            </td>
-
-            {/* Arrow */}
-            <td className="py-4 px-2 text-right text-gray-500">
-                ➜
             </td>
         </tr>
     );
