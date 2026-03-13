@@ -27,8 +27,10 @@ export default function PatientCard({ patient }: { patient: Patient }) {
 
                 <div className="flex items-center gap-3">
                     <Image
-                        src={patient.photo_url}
+                        src={patient.photo_url || "https://gov.uk/lorem/quisque/ut/erat/curabitur/gravida.xml?iaculis=accumsan&congue=tortor&vivamus=quis&metus=turpis&arcu=sed&adipiscing=ante&molestie=vivamus&hendrerit=tortor&at=duis&vulputate=mattis&vitae=egestas&nisl=metus&aenean=aenean&lectus=fermentum&pellentesque=donec&eget=ut&nunc=mauris&donec=eget&quis=massa&orci=tempor&eget=convallis&orci=nulla&vehicula=neque&condimentum=libero&curabitur=convallis&in=eget&libero=eleifend&ut=luctus&massa=ultricies&volutpat=eu"}
                         alt={patient.patient_name}
+                        width={48}
+                        height={48}
                         className="w-12 h-12 rounded-full object-cover"
                     />
 

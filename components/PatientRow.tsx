@@ -20,7 +20,7 @@ const PatientRow = ({ p }: Props) => {
             <td className="py-4 px-2">
                 <div className="flex items-center gap-3">
                     <Image
-                        src={p.photo_url}
+                        src={p.photo_url || "https://gov.uk/lorem/quisque/ut/erat/curabitur/gravida.xml?iaculis=accumsan&congue=tortor&vivamus=quis&metus=turpis&arcu=sed&adipiscing=ante&molestie=vivamus&hendrerit=tortor&at=duis&vulputate=mattis&vitae=egestas&nisl=metus&aenean=aenean&lectus=fermentum&pellentesque=donec&eget=ut&nunc=mauris&donec=eget&quis=massa&orci=tempor&eget=convallis&orci=nulla&vehicula=neque&condimentum=libero&curabitur=convallis&in=eget&libero=eleifend&ut=luctus&massa=ultricies&volutpat=eu"}
                         alt={p.patient_name}
                         width={32}
                         height={32}
