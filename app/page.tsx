@@ -6,6 +6,7 @@ import PatientCard from "@/components/PatientCard";
 import PatientTable from "@/components/PatientTable";
 import { ApiResponse, Patient } from "@/lib/types";
 import Pagination from "@/components/Pagination";
+import Image from "next/image";
 
 export default function Home() {
 
@@ -107,12 +108,13 @@ export default function Home() {
   return (
     <div className="page-background">
       {/* Header Section */}
-      <div className="medical-header">
+      <div className="relative medical-header bg-blue-400 py-4 md:py-5 lg:py-6 ">
+        <div className="absolute right-4"><Image width={400} height={40} alt="" src={'/header.png'}></Image></div>
         <div className="max-w-6xl mx-auto">
           <div className="flex items-end justify-between">
             <div>
-              <h1 className="text-4xl font-bold mb-2">Patient Directory</h1>
-              <p className="text-xl opacity-90">
+              <h1 className="text-4xl font-bold mb-2 text-white">Patient Directory</h1>
+              <p className="text-xl opacity-90 text-white">
                 {totalItems} Patient{totalItems !== 1 ? "s" : ""} Found
               </p>
             </div>
